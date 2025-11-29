@@ -1,4 +1,4 @@
-# Murf Voice Agent Starter
+Sales Agent Starter
 
 Build a **streaming, low‑latency voice agent** powered by:
 
@@ -339,3 +339,4 @@ In the browser (`recorder.js`):
     - Visualizations of audio or latency.
 
 Use this starter as the base for your own **Murf‑powered voice agents**, adapting the pipeline, prompts, and UI for your specific product or demo.
+
